@@ -17,10 +17,13 @@ NULL
 
 
 
-#' @import stats methods graphics
+#' @importFrom stats dpois logLik optim p.adjust r2dtable rbinom rgamma
+#'   rmultinom rpois runif setNames
+#' @importFrom methods is
+#' @importFrom graphics barplot plot
 #' @importFrom data.table data.table as.data.table
 #' @importFrom utils capture.output tail head
-#' @import bit64
+#' @importFrom bit64 integer64
 
 NULL
 
